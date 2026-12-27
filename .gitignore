@@ -1,0 +1,47 @@
+# PhpStorm / JetBrains IDE
+.idea/
+*.iml
+
+# Internal project notes (not intended for the public repository)
+/DIAGNOSTICS.md
+/chatgpt.md
+
+# Secrets and credentials: do not commit files generated on a live host
+.env
+.env.*
+!.env.example
+*.secret
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+authorized_keys
+
+# Locally generated network, DHCP and DNS configurations
+60-rpi-gateway.yaml
+wpa-wlan0.conf
+kea-dhcp4.conf
+kea-dhcp-ddns.conf
+kea-dhcp4-reservations.conf
+rpi-gateway-zones.conf
+
+# Temporary files, logs, backups and editor swap files
+*.log
+*.tmp
+*.bak
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+
+# Copies with numbered suffixes, e.g. configure-bind(2).sh or README(4).md
+*\([0-9]\).sh
+*\([0-9]\).md
+*\([0-9][0-9]\).sh
+*\([0-9][0-9]\).md
